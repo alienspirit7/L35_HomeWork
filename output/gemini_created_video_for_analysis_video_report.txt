@@ -1,0 +1,59 @@
+VIDEO METADATA REPORT
+Generated: Sat Jan 31 18:58:53 IST 2026
+Input: input/gemini_created_video_for_analysis.mp4
+
+=== BASIC VIDEO PROPERTIES ===
+codec_name=h264
+profile=High
+width=1280
+height=720
+pix_fmt=yuv420p
+r_frame_rate=24/1
+duration=22.000000
+bit_rate=7475711
+nb_frames=528
+
+=== CONTAINER INFO ===
+nb_streams=2
+format_name=mov,mp4,m4a,3gp,3g2,mj2
+duration=22.000000
+size=20922137
+bit_rate=7608049
+
+=== COLOR INFO ===
+color_range=unknown
+color_space=unknown
+color_transfer=unknown
+color_primaries=unknown
+bits_per_raw_sample=8
+
+=== FRAME ANALYSIS ===
+I-frames: 8 | P-frames: 520 | B-frames: 0
+0
+GOP (first 30): I P P P P P P P P P P P P P P P P P P P P P P P P P P P P P 
+
+=== AUDIO INFO ===
+codec_name=aac
+sample_rate=48000
+channels=2
+channel_layout=stereo
+bit_rate=128088
+
+=== STREAMS ===
+index=0
+codec_name=h264
+codec_type=video
+
+index=1
+codec_name=aac
+codec_type=audio
+
+=== SCENE CHANGES ===
+[Parsed_showinfo_1 @ 0x138f7bb70] config in time_base: 1/15360, frame_rate: 24/1
+[Parsed_showinfo_1 @ 0x138f7bb70] config out time_base: 0/0, frame_rate: 0/0
+
+=== SUMMARY ===
+Resolution: 1280x720 | FPS: 24/1
+Codec: h264 (High)
+I: 8 | P: 520 | B: 0
+0

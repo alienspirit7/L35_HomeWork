@@ -1,0 +1,6 @@
+# Python Dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# System Dependencies (install via brew/apt, not pip):
+# - FFmpeg: brew install ffmpeg (macOS) or apt install ffmpeg (Linux)
