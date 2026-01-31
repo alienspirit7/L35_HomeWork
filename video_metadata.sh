@@ -64,9 +64,12 @@ echo "Analyzing frames..."
 echo "=== FRAME ANALYSIS ===" >> "$REPORT"
 FRAMES=$(ffprobe -v error -select_streams v:0 -show_frames \
     -show_entries frame=pict_type -of csv=p=0 "$INPUT" 2>/dev/null)
-I_COUNT=$(echo "$FRAMES" | grep -c "^I$" || echo 0)
-P_COUNT=$(echo "$FRAMES" | grep -c "^P$" || echo 0)
-B_COUNT=$(echo "$FRAMES" | grep -c "^B$" || echo 0)
+I_COUNT=$(echo "$FRAMES" | grep -c "^I" 2>/dev/null || true)
+P_COUNT=$(echo "$FRAMES" | grep -c "^P" 2>/dev/null || true)  
+B_COUNT=$(echo "$FRAMES" | grep -c "^B" 2>/dev/null || true)
+[ -z "$I_COUNT" ] && I_COUNT=0
+[ -z "$P_COUNT" ] && P_COUNT=0
+[ -z "$B_COUNT" ] && B_COUNT=0
 echo "I-frames: $I_COUNT | P-frames: $P_COUNT | B-frames: $B_COUNT" >> "$REPORT"
 echo "GOP (first 30): $(echo "$FRAMES" | head -30 | tr '\n' ' ')" >> "$REPORT"
 echo >> "$REPORT"

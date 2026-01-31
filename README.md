@@ -159,11 +159,16 @@ Based on our analysis of `gemini_created_video_for_analysis.mp4`:
 
 The GOP structure determines how frames are encoded:
 
-| Frame Type | Description |
-|------------|-------------|
-| **I-frame** (Intra) | Complete image, no dependencies. Acts as keyframe. |
-| **P-frame** (Predicted) | Encoded as differences from previous frame |
-| **B-frame** (Bidirectional) | Encoded using both past and future frames |
+| Frame Type | Description | Count (Sample Video) |
+|------------|-------------|---------------------|
+| **I-frame** (Intra) | Complete image, no dependencies. Acts as keyframe. | 8 |
+| **P-frame** (Predicted) | Encoded as differences from previous frame | 520 |
+| **B-frame** (Bidirectional) | Encoded using both past and future frames | 0 |
+
+**GOP Pattern (first 30 frames):** `I P P P P P P P P P P P P P P P P P P P P P P P P P P P P P`
+
+> [!NOTE]
+> This video uses only I and P frames (no B-frames), which is common for low-latency encoding.
 
 ---
 

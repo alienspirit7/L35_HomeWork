@@ -1,5 +1,5 @@
 VIDEO METADATA REPORT
-Generated: Sat Jan 31 18:58:53 IST 2026
+Generated: Sat Jan 31 19:06:22 IST 2026
 Input: input/gemini_created_video_for_analysis.mp4
 
 === BASIC VIDEO PROPERTIES ===
@@ -29,7 +29,6 @@ bits_per_raw_sample=8
 
 === FRAME ANALYSIS ===
 I-frames: 8 | P-frames: 520 | B-frames: 0
-0
 GOP (first 30): I P P P P P P P P P P P P P P P P P P P P P P P P P P P P P 
 
 === AUDIO INFO ===
@@ -49,11 +48,10 @@ codec_name=aac
 codec_type=audio
 
 === SCENE CHANGES ===
-[Parsed_showinfo_1 @ 0x138f7bb70] config in time_base: 1/15360, frame_rate: 24/1
-[Parsed_showinfo_1 @ 0x138f7bb70] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 0x105b04380] config in time_base: 1/15360, frame_rate: 24/1
+[Parsed_showinfo_1 @ 0x105b04380] config out time_base: 0/0, frame_rate: 0/0
 
 === SUMMARY ===
 Resolution: 1280x720 | FPS: 24/1
 Codec: h264 (High)
 I: 8 | P: 520 | B: 0
-0
